@@ -1,178 +1,39 @@
-# 👋 Hey, I'm Amarsingh
+![Amarsingh Thakur · Software engineer in Mumbai, India · AI systems and developer tools](assets/mumbai.webp)
 
-### Building systems where AI doesn't just generate — it **thinks, executes, and ships.**
+I’m **Amarsingh**, a software engineer in Mumbai with over a decade of experience. I build **agent runtimes and coding tools** in Go.
 
-I'm a software engineer exploring the intersection of **AI Agents, Developer Infrastructure, Distributed Systems, and Generative AI**.
+Here’s a distributed systems problem I keep coming back to: an agent opens a pull request, then crashes before it records the result. **How do you resume the run without opening a duplicate?**
 
-Currently building **autonomous software engineering systems** — agents that can plan, write code, run experiments, verify results, learn from execution, and keep working on long-running tasks.
-
----
-
-## 🧠 What I'm Building
-
-```text
-                    AUTONOMOUS SOFTWARE ENGINEERING
-
-      ┌──────────┐     ┌──────────┐     ┌──────────┐
-      │  PLAN    │ ──▶ │  EXECUTE │ ──▶ │  VERIFY  │
-      └──────────┘     └──────────┘     └──────────┘
-            ▲                                  │
-            │                                  ▼
-      ┌──────────┐     ┌──────────┐     ┌──────────┐
-      │  MEMORY  │ ◀── │  LEARN   │ ◀── │  EVALUATE│
-      └──────────┘     └──────────┘     └──────────┘
-```
-
-My current interests:
-
-**AI Agents** · **Coding Agents** · **Agent Harnesses** · **Long-Horizon Tasks**  
-**Context Engineering** · **Agent Memory** · **Multi-Agent Systems**  
-**Durable Execution** · **AI Infrastructure** · **GPU / Inference Optimization**
-
----
-
-## ⚡ Currently Building
-
-### [Chronos](https://github.com/spawn08/chronos)
-
-> **A durable runtime for long-running AI agents.**
-
-Exploring what happens when an AI agent is treated less like a chatbot and more like a **persistent software process**.
-
-`Planning` · `Memory` · `Subagents` · `Durable Execution` · `Sandboxing` · `MCP` · `A2A` · `Evals`
-
-**The bigger idea:**
-
-> Give agents the infrastructure required to work autonomously for hours, days, or longer — without losing state, context, or control.
-
----
-
-## 🔬 Things I'm Curious About
-
-- Can coding agents reliably handle **100+ step software engineering tasks**?
-- What does the **OS for autonomous agents** look like?
-- How should agents manage context across millions of tokens?
-- Can agents learn reusable engineering knowledge from previous executions?
-- What is the right architecture for **persistent agent memory**?
-- How do we evaluate agents on **real software outcomes**, rather than benchmark scores?
-- Can autonomous software delivery become a production system rather than a developer experiment?
-
----
-
-## 🛠️ My Stack
-
-### AI / ML
-
-`LLMs` `PyTorch` `Transformers` `Diffusers` `RAG` `Vision` `Multimodal AI`
-
-### Agent Systems
-
-`Agent Runtimes` `MCP` `A2A` `Multi-Agent Systems` `Memory` `Evals` `Sandboxing`
-
-### Backend
-
-`Java` `Python` `Go` `C++` `Quarkus` `Spring Boot` `FastAPI`
-
-### Infrastructure
-
-`Kubernetes` `Docker` `Kafka` `Redis` `PostgreSQL` `ClickHouse` `Terraform` `Azure`
-
----
-
-## 🚀 Selected Projects
+## Open source
 
 <table>
-<tr>
-<td width="50%">
-
-### ⚙️ Chronos
-
-Durable execution infrastructure for AI agents.
-
-**Agents · Memory · Planning · Subagents · MCP · A2A**
-
-</td>
-
-<td width="50%">
-
-### 🎨 Kolors SDXL
-
-Experiments around generative image models and diffusion pipelines.
-
-**SDXL · PyTorch · Diffusers**
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🤖 Agentic AI Interview Kit
-
-Exploring architectures and engineering patterns for agentic systems.
-
-**Agents · LLMs · System Design**
-
-</td>
-
-<td width="50%">
-
-### 🏗️ System Design
-
-Large-scale distributed systems and AI architecture explorations.
-
-**Distributed Systems · Architecture · GenAI**
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/spawn08/chronos"><img src="assets/chronos.webp" width="100%" alt="Chronos — agent runtime"></a>
+      <h3><a href="https://github.com/spawn08/chronos">Chronos</a></h3>
+      <p>A Go framework for long-running agents. Save a checkpoint, inspect a failed run, or replay it from an earlier step.</p>
+      <a href="https://spawn08.github.io/chronos/guides/durable-execution">Durable execution →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/spawn08/chronos-code"><img src="assets/chronos-code.webp" width="100%" alt="Chronos Code — coding agent"></a>
+      <h3><a href="https://github.com/spawn08/chronos-code">Chronos Code</a></h3>
+      <p>A coding agent built on Chronos. Explore a codebase, delegate work and resume a session from the terminal.</p>
+      <a href="https://spawn08.github.io/chronos-code/agent-loop">The agent loop →</a>
+    </td>
+  </tr>
 </table>
 
----
+## Field guides
 
-## 📊 GitHub
+I learn by building small examples and writing down what they teach me.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=spawn08&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=spawn08&layout=compact&theme=transparent&hide_border=true" height="165"/>
-</p>
-
----
-
-## 🧭 Currently Exploring
-
-```text
-AI Agents
-    ├── Long-Horizon Execution
-    ├── Context Engineering
-    ├── Persistent Memory
-    ├── Multi-Agent Collaboration
-    └── Agent Evaluation
-
-AI Infrastructure
-    ├── Durable Execution
-    ├── Model Serving
-    ├── Inference Optimization
-    ├── GPU Computing
-    └── Distributed Systems
-
-Autonomous Software Engineering
-    ├── Coding Agents
-    ├── Code Intelligence
-    ├── Code Graphs
-    ├── Agent Harnesses
-    └── Autonomous Delivery
-```
+| Guide | Start with a question |
+| :--- | :--- |
+| [**Agentic AI Interview Kit**](https://spawn08.github.io/agentic-ai-interview-kit/) | [How do you measure whether an agent got better?](https://spawn08.github.io/agentic-ai-interview-kit/implementations/evaluation-harness) |
+| [**LLMBase**](https://spawn08.github.io/llmbase/) | [What does a transformer cache between tokens?](https://spawn08.github.io/llmbase/04_inference/kv_cache/) |
+| [**System Design**](https://spawn08.github.io/system-design-interview/) | [How do you enforce a rate limit across servers?](https://spawn08.github.io/system-design-interview/software_system_design/rate_limiter/) |
+| [**Algorithms**](https://spawn08.github.io/ds-algo-interview/) | [How does a sliding window find the longest substring without repeats?](https://spawn08.github.io/ds-algo-interview/#/problem/longest-substring-no-repeat) |
 
 ---
 
-### 💭 One thing I'm trying to figure out
-
-> **What happens when software engineers stop writing every step — and start designing systems that can figure out the steps themselves?**
-
----
-
-<p align="center">
-
-**Build → Break → Learn → Repeat**
-
-</p>
+**Did an agent get stuck or repeat a step?** I’d love a small example I can replay. Share it in [Chronos](https://github.com/spawn08/chronos/issues) or [Chronos Code](https://github.com/spawn08/chronos-code/issues).
